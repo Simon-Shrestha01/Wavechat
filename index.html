@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wavechat</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="dark-mode">
+  <div class="app-shell">
+    <aside class="server-panel">
+      <div class="server-logo">W</div>
+      <div id="serverList" class="server-list"></div>
+      <button id="addServerButton" class="server-icon add-server" aria-label="Add server">+</button>
+    </aside>
+
+    <aside class="channel-panel">
+      <div class="channel-header">
+        <h2>Direct Messages</h2>
+        <button id="themeToggle" class="theme-button" aria-label="Toggle dark mode">Light</button>
+      </div>
+
+      <div class="signin-panel">
+        <h3>Sign In</h3>
+        <p>Log in to start chatting and access your direct messages.</p>
+        <button class="signin-button">Sign In</button>
+      </div>
+    </aside>
+
+    <main class="content-panel">
+      <div class="placeholder-card">
+        <h3>Welcome to Wavechat</h3>
+        <p>A very good Discord-style chat application.</p>
+      </div>
+    </main>
+  </div>
+
+  <div id="createServerModal" class="modal-overlay hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h3>Create Server</h3>
+          <p>Enter a name to create a new server.</p>
+        </div>
+        <button id="closeServerModal" class="icon-button" aria-label="Close modal">×</button>
+      </div>
+      <form id="createServerForm" class="create-server-form">
+        <label for="serverNameInput">Server Name</label>
+        <input id="serverNameInput" type="text" placeholder="My Server" required maxlength="20" />
+        <div class="modal-actions">
+          <button type="button" id="cancelServerModal" class="secondary-button">Cancel</button>
+          <button type="submit" class="primary-button">Create Server</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
