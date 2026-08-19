@@ -1,0 +1,115 @@
+[06-Aug-2026 02:32:42 UTC] PHP Warning:  mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set() in C:\xampp\htdocs\Wavechat\process_auth.php on line 81
+[06-Aug-2026 02:43:54 UTC] SMTP banner: 220 smtp-relay.brevo.com ESMTP Service Ready
+[06-Aug-2026 02:43:54 UTC] SMTP EHLO response: 250-Hello localhost
+250-PIPELINING
+250-8BITMIME
+250-ENHANCEDSTATUSCODES
+250-CHUNKING
+250-STARTTLS
+250-AUTH PLAIN LOGIN CRAM-MD5
+250 SIZE 20971520
+[06-Aug-2026 02:43:54 UTC] SMTP EHLO after STARTTLS: 250-Hello localhost
+250-PIPELINING
+250-8BITMIME
+250-ENHANCEDSTATUSCODES
+250-CHUNKING
+250-AUTH PLAIN LOGIN CRAM-MD5
+250 SIZE 20971520
+[06-Aug-2026 02:43:55 UTC] SMTP DATA response: 354 Go ahead. End your data with <CR><LF>.<CR><LF>
+[06-Aug-2026 02:43:55 UTC] SMTP DATA end response: 250 2.0.0 OK: queued as <202608060243.86615203759@smtp-relay.sendinblue.com>
+[06-Aug-2026 02:43:55 UTC] SMTP direct send succeeded for prabijsigdel42@gmail.com
+[06-Aug-2026 02:45:31 UTC] SMTP banner: 220 smtp-relay.brevo.com ESMTP Service Ready
+[06-Aug-2026 02:45:31 UTC] SMTP EHLO response: 250-Hello localhost
+250-PIPELINING
+250-8BITMIME
+250-ENHANCEDSTATUSCODES
+250-CHUNKING
+250-STARTTLS
+250-AUTH PLAIN LOGIN CRAM-MD5
+250 SIZE 20971520
+[06-Aug-2026 02:45:31 UTC] SMTP EHLO after STARTTLS: 250-Hello localhost
+250-PIPELINING
+250-8BITMIME
+250-ENHANCEDSTATUSCODES
+250-CHUNKING
+250-AUTH PLAIN LOGIN CRAM-MD5
+250 SIZE 20971520
+[06-Aug-2026 02:45:32 UTC] SMTP DATA response: 354 Go ahead. End your data with <CR><LF>.<CR><LF>
+[06-Aug-2026 02:45:32 UTC] SMTP DATA end response: 250 2.0.0 OK: queued as <202608060245.28729371223@smtp-relay.sendinblue.com>
+[06-Aug-2026 02:45:32 UTC] SMTP direct send succeeded for parbijsigdel42@gmail.com
+[06-Aug-2026 02:52:08 UTC] SMTP banner: 220 smtp-relay.brevo.com ESMTP Service Ready
+[06-Aug-2026 02:52:08 UTC] SMTP EHLO response: 250-Hello localhost
+250-PIPELINING
+250-8BITMIME
+250-ENHANCEDSTATUSCODES
+250-CHUNKING
+250-STARTTLS
+250-AUTH CRAM-MD5 PLAIN LOGIN
+250 SIZE 20971520
+[06-Aug-2026 02:52:09 UTC] SMTP EHLO after STARTTLS: 250-Hello localhost
+250-PIPELINING
+250-8BITMIME
+250-ENHANCEDSTATUSCODES
+250-CHUNKING
+250-AUTH PLAIN LOGIN CRAM-MD5
+250 SIZE 20971520
+[06-Aug-2026 02:52:09 UTC] SMTP DATA response: 354 Go ahead. End your data with <CR><LF>.<CR><LF>
+[06-Aug-2026 02:52:10 UTC] SMTP DATA end response: 250 2.0.0 OK: queued as <202608060252.80894151903@smtp-relay.sendinblue.com>
+[06-Aug-2026 02:52:10 UTC] SMTP direct send succeeded for krishammaharajann@gmail.com
+[06-Aug-2026 02:54:20 UTC] SMTP banner: 220 smtp-relay.brevo.com ESMTP Service Ready
+[06-Aug-2026 02:54:20 UTC] SMTP EHLO response: 250-Hello localhost
+250-PIPELINING
+250-8BITMIME
+250-ENHANCEDSTATUSCODES
+250-CHUNKING
+250-STARTTLS
+250-AUTH PLAIN LOGIN CRAM-MD5
+250 SIZE 20971520
+[06-Aug-2026 02:54:21 UTC] SMTP EHLO after STARTTLS: 250-Hello localhost
+250-PIPELINING
+250-8BITMIME
+250-ENHANCEDSTATUSCODES
+250-CHUNKING
+250-AUTH PLAIN LOGIN CRAM-MD5
+250 SIZE 20971520
+[06-Aug-2026 02:54:24 UTC] SMTP DATA response: 354 Go ahead. End your data with <CR><LF>.<CR><LF>
+[06-Aug-2026 02:54:24 UTC] SMTP DATA end response: 250 2.0.0 OK: queued as <202608060254.76585888775@smtp-relay.sendinblue.com>
+[06-Aug-2026 02:54:24 UTC] SMTP direct send succeeded for harpalkhadka448@gmail.com
+[06-Aug-2026 04:47:52 UTC] SMTP banner: 220 smtp-relay.brevo.com ESMTP Service Ready
+[06-Aug-2026 04:47:52 UTC] SMTP EHLO response: 250-Hello localhost
+250-PIPELINING
+250-8BITMIME
+250-ENHANCEDSTATUSCODES
+250-CHUNKING
+250-STARTTLS
+250-AUTH PLAIN LOGIN CRAM-MD5
+250 SIZE 20971520
+[06-Aug-2026 04:47:53 UTC] SMTP EHLO after STARTTLS: 250-Hello localhost
+250-PIPELINING
+250-8BITMIME
+250-ENHANCEDSTATUSCODES
+250-CHUNKING
+250-AUTH CRAM-MD5 PLAIN LOGIN
+250 SIZE 20971520
+[06-Aug-2026 04:47:56 UTC] SMTP DATA response: 354 Go ahead. End your data with <CR><LF>.<CR><LF>
+[06-Aug-2026 04:47:57 UTC] SMTP DATA end response: 250 2.0.0 OK: queued as <202608060447.98517078366@smtp-relay.sendinblue.com>
+[06-Aug-2026 04:47:57 UTC] SMTP direct send succeeded for vibe.shradha@gmail.com
+[06-Aug-2026 04:51:01 UTC] SMTP banner: 220 smtp-relay.brevo.com ESMTP Service Ready
+[06-Aug-2026 04:51:01 UTC] SMTP EHLO response: 250-Hello localhost
+250-PIPELINING
+250-8BITMIME
+250-ENHANCEDSTATUSCODES
+250-CHUNKING
+250-STARTTLS
+250-AUTH PLAIN LOGIN CRAM-MD5
+250 SIZE 20971520
+[06-Aug-2026 04:51:02 UTC] SMTP EHLO after STARTTLS: 250-Hello localhost
+250-PIPELINING
+250-8BITMIME
+250-ENHANCEDSTATUSCODES
+250-CHUNKING
+250-AUTH PLAIN LOGIN CRAM-MD5
+250 SIZE 20971520
+[06-Aug-2026 04:51:02 UTC] SMTP DATA response: 354 Go ahead. End your data with <CR><LF>.<CR><LF>
+[06-Aug-2026 04:51:02 UTC] SMTP DATA end response: 250 2.0.0 OK: queued as <202608060451.64426176134@smtp-relay.sendinblue.com>
+[06-Aug-2026 04:51:02 UTC] SMTP direct send succeeded for nelevi9122@aghism.com
